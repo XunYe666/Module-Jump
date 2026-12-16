@@ -3,7 +3,7 @@
 #!author=小y
 
 [Script]
-ModuleJump = type=http-response, pattern=^https://((pluginhub|hub)\.kelee\.one|surge\.qingr\.moe)/, script-path=https://raw.githubusercontent.com/XunYe666/Module-Jump/main/ModuleJump.js, requires-body=true, timeout=10
+ModuleJump = type=http-response, pattern=^https://((pluginhub|hub)\.kelee\.one|surge\.qingr\.moe)/, script-path=https://raw.githubusercontent.com/XunYe666/Module-Jump/main/ModuleJump.js, requires-body=true, timeout=10, max-size=5242880
 
 [MITM]
 hostname = %APPEND% pluginhub.kelee.one, hub.kelee.one, surge.qingr.moe
